@@ -64,7 +64,7 @@
 
   <h3 id="dados-de-acesso">2.2 Dados de acesso</h3>
   <p>CPF ou número de celular e senha, usados para entrar no aplicativo. A senha é guardada apenas em formato criptografado irreversível (hash): depois de gravada, ninguém da nossa equipe consegue vê-la. Se a sua conta foi criada pelo seu nutricionista com uma senha inicial, você pode trocá-la pelo link de nova senha.</p>
-  <p>Se você esqueceu a senha ou ainda não criou uma, pode pedir pelo nosso site um link para criar uma senha nova, informando o CPF ou o celular do seu cadastro. Isso vale para pacientes do plano online e para pacientes ativos da clínica. O link é enviado por SMS e por e-mail somente para o celular e o e-mail que já estão no seu cadastro, só pode ser usado uma vez e vence em pouco tempo (24 horas para trocar a senha; até 7 dias no primeiro acesso do plano online). Antes de gravar a senha nova, pedimos que você confirme um dado da sua conta: o CPF ou, se a sua conta não tiver CPF, o número de celular completo. Se o CPF ou o celular informado não estiver cadastrado, nada é enviado.</p>
+  <p>Se você esqueceu a senha ou ainda não criou uma, pode pedir pelo nosso site um link para criar uma senha nova, informando o CPF ou o celular do seu cadastro. Isso vale para pacientes do plano online e para pacientes ativos da clínica. O link é enviado por SMS e por e-mail (se a sua conta não tiver CPF, só por SMS), somente para o celular e o e-mail que já estão no seu cadastro. Ele só pode ser usado uma vez e vence em pouco tempo (24 horas para trocar a senha; até 7 dias no primeiro acesso do plano online). Antes de gravar a senha nova, pedimos que você confirme um dado da sua conta: o CPF ou, se a sua conta não tiver CPF, o número de celular completo. Se o CPF ou o celular informado não estiver cadastrado, nada é enviado.</p>
 
   <h3>2.3 Dados de saúde (dados pessoais sensíveis)</h3>
   <p>Para prestar o acompanhamento nutricional e de treino, tratamos:</p>
@@ -87,7 +87,7 @@
   <ul>
     <li><strong>Onde pedimos:</strong> no cadastro do plano online, no nosso site, e no aplicativo, na reavaliação mensal do plano online (quando ela estiver disponível no seu plano). São até 3 fotos (frente, lado e costas). No aplicativo, você pode tirar a foto na hora com a câmera ou escolher uma da galeria.</li>
     <li><strong>Para que:</strong> comparar a sua evolução física ao longo do tempo e ajustar a sua dieta e o seu treino. As fotos fazem parte da sua avaliação, junto com o peso e as medidas.</li>
-    <li><strong>Quem vê:</strong> só a equipe de nutrição do plano online da NutriTrainer (os nutricionistas que cuidam do seu plano) e, quando necessário para suporte técnico, os administradores do sistema. Todos entram com login e senha individuais.</li>
+    <li><strong>Quem vê:</strong> só a equipe do plano online da NutriTrainer (os profissionais que cuidam do seu plano, com formação em nutrição e em educação física) e, quando necessário para suporte técnico, os administradores do sistema. Todos entram com login e senha individuais.</li>
     <li><strong>O que nunca fazemos:</strong> as fotos nunca ficam públicas, nunca são usadas em publicidade ou divulgação (como "antes e depois") e não são vendidas nem compartilhadas com ninguém, exceto com os prestadores que as guardam e transportam para nós (DigitalOcean e Cloudflare, veja a <a href="#compartilhamento">seção 5</a>).</li>
     <li><strong>Onde ficam:</strong> em um espaço de armazenamento privado da DigitalOcean, em Nova York, nos Estados Unidos (veja a <a href="#transferencia-internacional">seção 6</a>). As fotos não têm endereço público: a equipe só consegue abri-las por um link temporário, criado na hora, que expira em 1 hora. O envio é feito por conexão criptografada (HTTPS).</li>
     <li><strong>No aplicativo (quando a reavaliação estiver disponível):</strong> o aplicativo reduz o tamanho da foto antes de enviar. Enquanto você não termina a reavaliação, ele guarda no próprio celular um rascunho e uma cópia das fotos escolhidas, para você continuar de onde parou. Isso é apagado quando você envia a reavaliação, quando sai da conta ou depois de 7 dias sem mexer. Se uma foto chegar aos nossos servidores e a reavaliação não for enviada, essa foto é apagada automaticamente em até 10 dias.</li>
@@ -143,7 +143,7 @@
 
   <h2 id="compartilhamento">5. Com quem compartilhamos</h2>
   <ul>
-    <li><strong>Profissional de nutrição</strong> responsável pelo seu acompanhamento, que tem acesso aos seus dados para prestar o atendimento. No plano online, a equipe de nutrição do plano online.</li>
+    <li><strong>Profissional de nutrição</strong> responsável pelo seu acompanhamento, que tem acesso aos seus dados para prestar o atendimento. No plano online, é a equipe do plano online: profissionais com formação em nutrição e em educação física, que prescrevem a sua dieta e o seu treino.</li>
     <li><strong>Prestadores de serviço (operadores)</strong> que tratam dados em nosso nome, sob contrato e apenas para as finalidades desta política:
       <ul>
         <li><strong>DigitalOcean</strong>: servidores, bancos de dados e armazenamento de arquivos, inclusive as fotos do corpo, em Nova York (EUA);</li>
