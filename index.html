@@ -76,7 +76,7 @@
     <li>hábitos alimentares e de treino: refeições e horários, suplementos, alimentos que você não come, restrições, rotina e experiência de treino;</li>
     <li>objetivos, plano alimentar, refeições livres registradas por você e as calorias correspondentes;</li>
     <li>treinos prescritos, cargas registradas por você e metas de dieta e treino cumpridas;</li>
-    <li>no plano online, quando disponível no seu plano: a reavaliação mensal (peso, medidas e como foi o mês: dieta, treino, fome, energia, dor ou lesão e comentários) e os pedidos de ajuste que você enviar à sua nutricionista.</li>
+    <li>no plano online, quando disponível no seu plano: a reavaliação mensal (peso, medidas e como foi o mês: dieta, treino, fome, energia, dor ou lesão e comentários) e os pedidos de ajuste que você enviar ao seu nutricionista.</li>
   </ul>
   <p>Parte desses dados é registrada pelo seu nutricionista e parte é registrada por você, no cadastro do site ou no aplicativo (por exemplo, ao atualizar seu peso, registrar uma refeição livre, anotar a carga de um exercício ou enviar uma reavaliação). No cadastro do site, se você não tiver suas medidas, pedimos que escolha a ilustração de corpo mais parecida com o seu; ela é uma imagem de referência, não uma foto sua.</p>
 
@@ -87,7 +87,7 @@
   <ul>
     <li><strong>Onde pedimos:</strong> no cadastro do plano online, no nosso site, e no aplicativo, na reavaliação mensal do plano online (quando ela estiver disponível no seu plano). São até 3 fotos (frente, lado e costas). No aplicativo, você pode tirar a foto na hora com a câmera ou escolher uma da galeria.</li>
     <li><strong>Para que:</strong> comparar a sua evolução física ao longo do tempo e ajustar a sua dieta e o seu treino. As fotos fazem parte da sua avaliação, junto com o peso e as medidas.</li>
-    <li><strong>Quem vê:</strong> só a equipe de nutrição do plano online da NutriTrainer (as nutricionistas que cuidam do seu plano) e, quando necessário para suporte técnico, os administradores do sistema. Todos entram com login e senha individuais.</li>
+    <li><strong>Quem vê:</strong> só a equipe de nutrição do plano online da NutriTrainer (os nutricionistas que cuidam do seu plano) e, quando necessário para suporte técnico, os administradores do sistema. Todos entram com login e senha individuais.</li>
     <li><strong>O que nunca fazemos:</strong> as fotos nunca ficam públicas, nunca são usadas em publicidade ou divulgação (como "antes e depois") e não são vendidas nem compartilhadas com ninguém, exceto com os prestadores que as guardam e transportam para nós (DigitalOcean e Cloudflare, veja a <a href="#compartilhamento">seção 5</a>).</li>
     <li><strong>Onde ficam:</strong> em um espaço de armazenamento privado da DigitalOcean, em Nova York, nos Estados Unidos (veja a <a href="#transferencia-internacional">seção 6</a>). As fotos não têm endereço público: a equipe só consegue abri-las por um link temporário, criado na hora, que expira em 1 hora. O envio é feito por conexão criptografada (HTTPS).</li>
     <li><strong>No aplicativo (quando a reavaliação estiver disponível):</strong> o aplicativo reduz o tamanho da foto antes de enviar. Enquanto você não termina a reavaliação, ele guarda no próprio celular um rascunho e uma cópia das fotos escolhidas, para você continuar de onde parou. Isso é apagado quando você envia a reavaliação, quando sai da conta ou depois de 7 dias sem mexer. Se uma foto chegar aos nossos servidores e a reavaliação não for enviada, essa foto é apagada automaticamente em até 10 dias.</li>
@@ -109,7 +109,7 @@
   <p>Se um pagamento não for confirmado, avisamos você e damos alguns dias para regularizar. Depois desse prazo, o acesso à dieta e ao treino no aplicativo pode ser suspenso até o pagamento. Você pode cancelar a assinatura pelo próprio aplicativo, na tela "Conta"; o aplicativo pede um motivo, que é opcional. Nem a suspensão nem o cancelamento apagam os seus dados; para isso, veja a <a href="#exclusao-de-dados">seção 8</a>.</p>
 
   <h3 id="mensagens-automaticas">2.7 Mensagens automáticas (SMS e e-mail)</h3>
-  <p>Enviamos SMS e e-mails automáticos sobre a sua conta e o seu plano, como: código de verificação do cadastro, confirmação de pagamento, link para criar ou trocar a senha (e, no plano online, lembrete para criar a senha), aviso de pagamento pendente, de acesso suspenso e de cancelamento, aviso de que sua dieta e seu treino estão prontos e, quando disponível no seu plano, lembretes e respostas da reavaliação mensal e dos pedidos de ajuste. Os SMS não trazem dados de saúde. Os e-mails vão só para o e-mail do seu cadastro e podem trazer a resposta da sua nutricionista a um pedido seu.</p>
+  <p>Enviamos SMS e e-mails automáticos sobre a sua conta e o seu plano, como: código de verificação do cadastro, confirmação de pagamento, link para criar ou trocar a senha (e, no plano online, lembrete para criar a senha), aviso de pagamento pendente, de acesso suspenso e de cancelamento, aviso de que sua dieta e seu treino estão prontos e, quando disponível no seu plano, lembretes e respostas da reavaliação mensal e dos pedidos de ajuste. Os SMS não trazem dados de saúde. Os e-mails vão só para o e-mail do seu cadastro e podem trazer a resposta do seu nutricionista a um pedido seu.</p>
 
   <h3 id="dados-tecnicos">2.8 Dados técnicos</h3>
   <p>Para o Serviço funcionar com segurança, tratamos dados técnicos das conexões, como data e hora, endereço IP, versão e sistema do aplicativo (Android ou iOS) e mensagens de erro. Eles servem para manter o Serviço no ar, corrigir falhas e evitar abusos (por exemplo, limitar tentativas repetidas de pedir um link de senha). Os registros técnicos (logs) podem incluir identificadores internos e, em algumas falhas de envio de mensagem, o e-mail ou o celular de destino.</p>
@@ -151,7 +151,7 @@
         <li><strong>Asaas</strong>: processamento de pagamentos (recebe os dados de cobrança descritos na <a href="#dados-de-pagamento">seção 2.6</a>);</li>
         <li><strong>Brevo</strong>: envio de e-mails;</li>
         <li><strong>Vonage</strong>: envio de SMS;</li>
-        <li><strong>Grafana Cloud</strong>: monitoramento e registros técnicos (<a href="#dados-tecnicos">seção 2.8</a>); os registros técnicos (logs) são recebidos na região de São Paulo (Brasil).</li>
+        <li><strong>Grafana Cloud</strong>: monitoramento, registros técnicos e métricas de funcionamento (<a href="#dados-tecnicos">seção 2.8</a>), recebidos na região de São Paulo (Brasil).</li>
       </ul>
       Nenhum desses prestadores guarda as suas fotos, com exceção da DigitalOcean, que as armazena. No site, o envio das fotos passa pela rede da Cloudflare, que só faz a entrega, sem guardar.</li>
     <li><strong>Serviços usados pelo site do plano online</strong>:
@@ -171,8 +171,8 @@
   <p>Onde os prestadores citados acima tratam os dados:</p>
   <ul>
     <li>Os nossos servidores, os bancos de dados e os arquivos, inclusive as <strong>fotos do corpo</strong>, ficam na <strong>DigitalOcean</strong>, em Nova York, nos <strong>Estados Unidos</strong>.</li>
-    <li><strong>Cloudflare</strong>, <strong>Brevo</strong>, <strong>Vonage</strong>, <strong>Calendly</strong>, <strong>Google Fonts</strong> e <strong>Vimeo</strong> podem tratar dados em outros países, como os Estados Unidos e países da União Europeia.</li>
-    <li>Ficam no Brasil: a <strong>Asaas</strong>, o <strong>ViaCEP</strong> e o recebimento dos registros técnicos (logs) pelo <strong>Grafana Cloud</strong>, na região de São Paulo.</li>
+    <li><strong>Asaas</strong>, <strong>ViaCEP</strong>, <strong>Cloudflare</strong>, <strong>Brevo</strong>, <strong>Vonage</strong>, <strong>Calendly</strong>, <strong>Google Fonts</strong>, <strong>Vimeo</strong> e <strong>WhatsApp</strong> (Meta) podem tratar dados em outros países, como os Estados Unidos e países da União Europeia.</li>
+    <li>Fica no Brasil o recebimento dos registros técnicos e das métricas de funcionamento pelo <strong>Grafana Cloud</strong>, na região de São Paulo.</li>
   </ul>
   <p>As transferências para fora do Brasil ocorrem nas hipóteses permitidas pelo art. 33 da LGPD, com prestadores que adotam medidas de proteção de dados compatíveis com as exigidas pela lei brasileira.</p>
 
@@ -193,7 +193,7 @@
       <li>Podemos pedir uma confirmação para verificar que o pedido foi feito pelo titular da conta.</li>
       <li>Concluímos a exclusão em até 30 dias e avisamos você. Se algum dado precisar ser mantido por obrigação legal, informaremos qual e por quanto tempo.</li>
     </ol>
-    <p>Apagar as fotos não interrompe o seu acompanhamento: a sua nutricionista continua com as medidas e os demais dados. Cancelar a assinatura não apaga a sua conta nem os seus dados; para isso, faça o pedido acima.</p>
+    <p>Apagar as fotos não interrompe o seu acompanhamento: o seu nutricionista continua com as medidas e os demais dados. Cancelar a assinatura não apaga a sua conta nem os seus dados; para isso, faça o pedido acima.</p>
   </div>
 
   <h2 id="direitos">9. Seus direitos</h2>
@@ -216,7 +216,7 @@
   <p>O Serviço é destinado a maiores de 18 anos. O acompanhamento de menores de idade só pode ocorrer com autorização e consentimento específico de um dos pais ou do responsável legal, conforme o art. 14 da LGPD.</p>
 
   <h2 id="cookies">12. Cookies</h2>
-  <p>O aplicativo não usa cookies próprios: guarda no celular só o necessário para funcionar, como o seu login, que é apagado quando você sai da conta, e o rascunho da reavaliação (<a href="#fotos-do-corpo">seção 2.4</a>). A página do Calendly, aberta em "Agendar consulta", pode usar cookies do próprio Calendly.</p>
+  <p>O aplicativo não usa cookies próprios: guarda no celular só o necessário para funcionar, como o seu login, que é apagado quando você sai da conta, e, quando a reavaliação estiver disponível, o rascunho dela (<a href="#fotos-do-corpo">seção 2.4</a>). A página do Calendly, aberta em "Agendar consulta", pode usar cookies do próprio Calendly.</p>
   <p>Nossos sites podem usar cookies e armazenamento local estritamente necessários para o funcionamento, como manter sua sessão ativa, permitir que você continue o cadastro do plano online de onde parou e proteger a rede (Cloudflare). Nós não usamos cookies de publicidade nem de análise. O vídeo do Vimeo na página inicial, quando você toca para assistir, pode usar cookies do próprio Vimeo.</p>
 
   <h2 id="alteracoes">13. Alterações desta política</h2>
